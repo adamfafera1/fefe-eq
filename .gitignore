@@ -1,0 +1,12 @@
+build/
+dist/
+staging/
+cmake-build-*/
+.DS_Store
+*.xcodeproj
+*.xcworkspace
+xcuserdata/
+DerivedData/
+_compile_commands.json
+.idea/
+.vscode/

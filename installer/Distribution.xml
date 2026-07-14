@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<installer-gui-script minSpecVersion="2">
+    <title>FefeEQ</title>
+    <organization>com.fefesound</organization>
+    <domains enable_anywhere="false" enable_currentUserHome="false" enable_localSystem="true"/>
+    <options customize="never" require-scripts="true" hostArchitectures="arm64"/>
+    <welcome file="welcome.html"/>
+    <conclusion file="conclusion.html"/>
+    <choices-outline>
+        <line choice="default">
+            <line choice="fefeeq"/>
+        </line>
+    </choices-outline>
+    <choice id="default"/>
+    <choice id="fefeeq" visible="false">
+        <pkg-ref id="com.fefesound.fefeeq"/>
+    </choice>
+    <pkg-ref id="com.fefesound.fefeeq" version="1.0.0" onConclusion="none">FefeEQ-core.pkg</pkg-ref>
+</installer-gui-script>

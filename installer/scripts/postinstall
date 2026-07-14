@@ -1,0 +1,6 @@
+#!/bin/bash
+set -euo pipefail
+
+# Refreshes Logic's Audio Unit cache after install.
+killall -9 AudioComponentRegistrar 2>/dev/null || true
+exit 0
